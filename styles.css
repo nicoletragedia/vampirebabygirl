@@ -156,3 +156,57 @@ main { outline: none; }
   .featured-person .portrait-placeholder { max-height: 360px; margin-bottom: 16px; }
   .featured-person h2 { font-size: 1.9rem; }
 }
+/* NEW VAMPIREBABYGIRL LOGIN SCREEN */
+
+.entrance {
+    background: #7ABAB3 !important;
+    background-image: none !important;
+}
+
+.entrance-shade {
+    display: none;
+}
+
+.entrance::after {
+    display: none;
+}
+
+.film-logo {
+    font-family: Pixelify, monospace;
+    color: #C8F0F5;
+    text-shadow:
+        0 3px #77B9CB,
+        0 6px #355D78,
+        3px 9px #253D59,
+        0 0 20px rgba(200, 240, 245, .35);
+    letter-spacing: -0.07em;
+}
+
+.film-logo span {
+    color: #C8F0F5;
+}
+
+.login-button {
+    background: #B9E8EB;
+    border: 2px solid #29475D;
+    border-radius: 12px;
+    color: #669D9C;
+    font-family: Pixelify, monospace;
+    font-size: 1.1rem;
+    letter-spacing: .02em;
+    padding: 10px 18px;
+    box-shadow: 3px 4px 0 #29475D;
+    transition: transform .2s, box-shadow .2s;
+}
+
+.login-button:hover {
+    background: #D5F3F2;
+    color: #355D78;
+    transform: translateY(-2px);
+    box-shadow: 3px 6px 0 #29475D;
+}
+
+.login-button span:last-child {
+    margin-left: 12px;
+}
+
